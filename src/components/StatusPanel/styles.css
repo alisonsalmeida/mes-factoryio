@@ -1,0 +1,88 @@
+/* ... (Estilos anteriores do body, app-container, etc.) ... */
+
+/* --- Painel de Status --- */
+.status-panel {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+}
+
+.status-panel h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+}
+
+.status-display, .message-log {
+  margin-bottom: 12px;
+}
+
+.status-display label, .message-log label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+.status-text {
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: white;
+}
+
+/* Cores de Status */
+.status-idle {
+  background-color: #007bff; /* Azul */
+}
+.status-producing {
+  background-color: #ffc107; /* Laranja */
+  color: #333;
+}
+.status-retrieving {
+  background-color: #6f42c1; /* Roxo */
+}
+
+/* --- Mensagem do Sistema --- */
+.system-message {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 600;
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 4px;
+  min-height: 2em;
+}
+
+.is-success {
+  color: #28a745; /* Verde */
+  border-left: 5px solid #28a745;
+}
+
+.is-error {
+  color: #dc3545; /* Vermelho */
+  border-left: 5px solid #dc3545;
+}
+
+/* --- (Opcional) Estilos para os botões de simulação --- */
+.simulation-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px; /* Separa dos painéis reais */
+}
+.simulation-controls button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #e9ecef;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+}
+.simulation-controls button:hover {
+  background-color: #dcdcdc;
+}
